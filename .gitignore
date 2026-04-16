@@ -1,0 +1,18 @@
+# Build outputs
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.user
+
+# .NET
+*.suo
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
